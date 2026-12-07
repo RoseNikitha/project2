@@ -22,8 +22,8 @@ jobs:
         with:
           name: app-latest
           path: dist/
-  test:
-    runs-on: ubuntu-latest
+test:
+  runs-on: ubuntu-latest
     needs: build
 
     steps:
